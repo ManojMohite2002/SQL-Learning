@@ -2,7 +2,13 @@
 
 <div align="center">
 
-**12 lessons** &nbsp; / &nbsp; **3 business cases** &nbsp; / &nbsp; **4 related tables** &nbsp; / &nbsp; **SQLite**
+[![Checks](https://github.com/ManojMohite2002/SQL-Learning/actions/workflows/sql.yml/badge.svg)](https://github.com/ManojMohite2002/SQL-Learning/actions/workflows/sql.yml) &nbsp; **SQLite / Node 24** &nbsp; · &nbsp; [**Explore the expanded guide →**](GUIDE.md)
+
+</div>
+
+<div align="center">
+
+**20 lessons** &nbsp; / &nbsp; **10 business cases** &nbsp; / &nbsp; **8 tables** &nbsp; / &nbsp; **SQLite**
 
 [Explore the data](datasets/sales/README.md) · [Practice](exercises/README.md) · [Quick reference](resources/README.md) · [Roadmap](ROADMAP.md)
 
@@ -45,7 +51,9 @@ node scripts/check.mjs --show
 - [**Sales by representative**](business-scenarios/rep-performance/README.md) — Include every employee, even those without assigned customers. Rank by confirmed sales.
 - [**Order reconciliation**](business-scenarios/reconciliation/README.md) — Show confirmed order value, money received and unpaid balance. Include split receipts and unpaid orders.
 
-## Data model
+[More SQL and ERP reports](GUIDE.md)
+
+## Core data model
 
 ```mermaid
 erDiagram
@@ -58,3 +66,13 @@ erDiagram
 All names and transactions are fictional. Amounts are whole rupees. These are SQLite learning examples. [Dialect notes](resources/README.md) cover differences to check before adapting them to other systems.
 
 [How to add a lesson](CONTRIBUTING.md) · [Test runner](scripts/check.mjs)
+
+## Learning library
+
+[Java Learning](https://github.com/ManojMohite2002/Java-Learning) · [Spring Framework Learning](https://github.com/ManojMohite2002/Spring-Framework-Learning) · [Web Development Learning](https://github.com/ManojMohite2002/Web-Development-Learning) · [JavaScript Mini Projects](https://github.com/ManojMohite2002/JavaScript-Mini-Projects) · [Computer Science Fundamentals](https://github.com/ManojMohite2002/Computer-Science-Fundamentals)
+
+[Manoj Mohite](https://github.com/ManojMohite2002) · [NetSuite field notes](https://github.com/ManojMohite2002/NetSuite-Learning)
+
+### Credits and reuse
+
+This collection contains AI-assisted teaching examples and exercises. It uses fictional scenarios. The [MIT License](LICENSE-CODE.txt) applies to original source code, tests and scripts only. Standalone lessons, prose, datasets and artwork are excluded. Dependencies retain their own licenses.

@@ -29,3 +29,11 @@ CREATE TABLE payments (
 
 CREATE INDEX orders_customer ON orders(customer_id);
 CREATE INDEX payments_order ON payments(order_id);
+
+CREATE VIEW confirmed_orders AS SELECT * FROM orders WHERE status='confirmed';
+CREATE TABLE receipt_log(payment_id INTEGER) STRICT;
+CREATE TRIGGER log_receipt AFTER INSERT ON payments
+BEGIN INSERT INTO receipt_log VALUES (NEW.id); END;
+CREATE TABLE lots(sku TEXT PRIMARY KEY, received TEXT, units INTEGER, cost INTEGER) STRICT;
+CREATE TABLE bills(ref TEXT PRIMARY KEY, kind TEXT, partner TEXT, due TEXT, amount INTEGER, paid INTEGER) STRICT;
+CREATE TABLE bank(ref INTEGER PRIMARY KEY, amount INTEGER) STRICT;

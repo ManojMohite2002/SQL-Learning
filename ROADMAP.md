@@ -17,12 +17,8 @@
 - [x] [Common table expressions](modules/11-cte/README.md)
 - [x] [Window functions](modules/12-windows/README.md)
 
-## Planned topics
+## Additional material
 
-- [ ] Table design, normalization and schema changes
-- [ ] Data modification and transaction rollback
-- [ ] Set operators and views
-- [ ] Indexes and query plans
-- [ ] Inventory and stock movement reporting
-- [ ] Oracle, PostgreSQL and MySQL comparisons
-- [ ] SuiteQL reporting exercises using verified record definitions
+[Modules 13–20 and seven ERP cases](GUIDE.md)
+
+Next · Verify the server-dialect examples on native engines and extend reporting to SuiteQL.

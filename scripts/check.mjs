@@ -8,6 +8,9 @@ db.exec(read('datasets/sales/schema.sql'));
 db.exec(read('datasets/sales/seed.sql'));
 assert.throws(() => db.exec("INSERT INTO payments VALUES (6,999,100)"), /FOREIGN KEY/);
 assert.throws(() => db.exec("INSERT INTO payments VALUES (6,101,-1)"), /CHECK/);
+db.exec('BEGIN; INSERT INTO payments VALUES (99,106,50);');
+assert.equal(db.prepare('SELECT COUNT(*) AS n FROM receipt_log WHERE payment_id=99').get().n,1);
+db.exec('UPDATE payments SET amount=40 WHERE id=99; DELETE FROM payments WHERE id=99; ROLLBACK;');
 db.exec('PRAGMA query_only = ON');
 let tested = 0;
 for (const root of ['modules', 'business-scenarios']) {

@@ -20,3 +20,5 @@ Use [schema.sql](schema.sql) and [seed.sql](seed.sql) in that order in a fresh d
 - Orders 105 and 106 share a date. Use the order ID to make their sequence deterministic.
 
 This exercise treats every payment as final. There are no refunds, tax adjustments or foreign currencies.
+
+The additional tables are lots, bills, bank and receipt_log. Vendor and customer bills are an independent exercise. The sample bank statement intentionally differs from the receipt ledger.

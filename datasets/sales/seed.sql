@@ -17,3 +17,9 @@ INSERT INTO orders VALUES
 INSERT INTO payments VALUES
     (1,101,500), (2,101,700), (3,102,500),
     (4,103,600), (5,105,1000);
+
+INSERT INTO lots VALUES ('A','2026-01-01',10,50), ('B','2026-02-15',5,90);
+INSERT INTO bills VALUES
+ ('R1','AR','Dev','2026-02-01',800,500), ('R2','AR','Leela','2026-03-01',400,0),
+ ('P1','AP','Saffron','2026-02-20',900,400), ('P2','AP','Saffron','2026-02-22',200,200);
+INSERT INTO bank VALUES (1,500),(2,699),(3,500),(4,600);

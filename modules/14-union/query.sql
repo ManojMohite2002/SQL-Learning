@@ -1,0 +1,1 @@
+SELECT id FROM orders WHERE id<=102 UNION ALL SELECT id FROM orders WHERE id=102 ORDER BY id;
